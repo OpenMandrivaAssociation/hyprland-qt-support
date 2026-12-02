@@ -1,9 +1,9 @@
 Name:		hyprland-qt-support
 Version:	0.1.0
-Release:	2
+Release:	3
 Source0:	https://github.com/hyprwm/hyprland-qt-support/archive/v%{version}/%{name}-v%{version}.tar.gz
 Summary:	A qt6 qml style provider for hypr* apps.
-URL:		https://hyprland.org/
+URL:		https://hypr.land/
 License:	BSD-3-Clause
 Group:		Hyprland
 
